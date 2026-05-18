@@ -12,6 +12,6 @@ export const list = async (req: any, res: Response) => {
 };
 
 export const getByCode = async (req: Request, res: Response) => {
-  const data = await service.getByCode(req.params.code);
+  const data = await service.getByCode(req.params.code as string);
   res.json(data);
 };
